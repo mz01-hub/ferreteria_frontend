@@ -1,0 +1,35 @@
+.page {
+  h2 {
+    margin-bottom: 6px;
+  }
+
+  .subtitle {
+    margin-top: 0;
+    color: #666;
+  }
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 16px;
+  background: #fff;
+
+  h3 {
+    margin-top: 0;
+  }
+
+  button {
+    margin-top: 12px;
+    padding: 10px 14px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+}

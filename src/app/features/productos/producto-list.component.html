@@ -1,0 +1,24 @@
+<section class="page">
+  <h2>Inventario</h2>
+
+  @if (cargando) {
+    <p>Cargando productos...</p>
+  } @else if (error) {
+    <p>{{ error }}</p>
+  } @else if (productos.length > 0) {
+    <div class="grid">
+      @for (producto of productos; track producto.id) {
+        <article class="card">
+          <h3>{{ producto.nombre }}</h3>
+          <p><strong>Precio:</strong> ${{ producto.precio }}</p>
+          <p><strong>Stock:</strong> {{ producto.stock }}</p>
+          <button type="button" (click)="verDetalle(producto)">
+            Ver producto
+          </button>
+        </article>
+      }
+    </div>
+  } @else {
+    <p>No hay productos registrados.</p>
+  }
+</section>
